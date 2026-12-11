@@ -1,6 +1,8 @@
 🌤 WeatherAI - LSTM Forecasting Dashboard
 A professional, full-stack weather forecasting application built with FastAPI, Deep Learning (LSTM), and a custom Vanilla Web Frontend. This project demonstrates a robust machine learning deployment architecture, making it ideal for technical interviews.
 
+Live website: https://azhar-weather-temp.vercel.app/
+
 🚀 Overview
 WeatherAI uses Long Short-Term Memory (LSTM) networks to predict global weather patterns. Unlike simplified prototypes, this project features a dedicated FastAPI backend and a high-end, responsive Vanilla JS/CSS dashboard with real-time visualizations using Chart.js.
 
